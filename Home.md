@@ -1,1 +1,1 @@
-Welcome to the CS6432015 wiki!
+CS 6432015
